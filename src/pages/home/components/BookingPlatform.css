@@ -1,0 +1,2 @@
+.dash{display:grid;grid-template-columns:150px 1fr;gap:20px}.dash aside{display:grid;gap:6px;align-content:start}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}.stats div{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid}.stats b{font-size:1.6rem}

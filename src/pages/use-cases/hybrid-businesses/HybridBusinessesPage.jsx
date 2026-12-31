@@ -1,0 +1,5 @@
+import {Directory,List,Cards,FAQSection,enquiry} from '../../../components/common/blocks.jsx';
+
+export default function UseCasesHybridBusinessesPage(){
+  return <Directory title={"Hybrid Businesses"} intro={"Websites and software for hybrid businesses businesses."} trail={[['Use Cases','/use-cases'],["Hybrid Businesses"]]} list={[["Hotel + Spa + Restaurant", "Linking a stay with treatments and tables", "/use-cases/hybrid-businesses/hotel-spa-restaurant"], ["Photography Studio + Equipment Rental", "Separating session and kit availability", "/use-cases/hybrid-businesses/studio-and-equipment-rental"], ["Beauty Salon + Cosmetics Store", "Joining appointments with retail stock", "/use-cases/hybrid-businesses/salon-and-cosmetics-store"], ["Accommodation + Activities + Events", "Offering experiences during a stay", "/use-cases/hybrid-businesses/accommodation-and-activities"], ["Retail Store + Repair Services", "Tracking sales and repair jobs", "/use-cases/hybrid-businesses/retail-and-repair"]]}></Directory>;
+}

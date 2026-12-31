@@ -1,0 +1,5 @@
+import {Directory,List,Cards,FAQSection,enquiry} from '../../../components/common/blocks.jsx';
+
+export default function UseCasesProfessionalServicesPage(){
+  return <Directory title={"Professional & Business Services"} intro={"Websites and software for professional & business services businesses."} trail={[['Use Cases','/use-cases'],["Professional & Business Services"]]} list={[["Consultants", "Explaining expertise and qualifying leads", "/use-cases/professional-services/consultants"], ["Accountants", "Separating filing, bookkeeping and advisory work", "/use-cases/professional-services/accountants"], ["Legal Professionals", "Presenting practice areas with careful intake", "/use-cases/professional-services/legal-professionals"], ["Financial Advisors", "Stating services and arranging reviews", "/use-cases/professional-services/financial-advisors"], ["Marketing Agencies", "Collecting goals and budgets", "/use-cases/professional-services/marketing-agencies"], ["Professional Service Firms", "Organising several teams and offices", "/use-cases/professional-services/professional-firms"]]}></Directory>;
+}

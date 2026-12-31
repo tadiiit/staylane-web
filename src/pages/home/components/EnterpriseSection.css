@@ -1,0 +1,1 @@
+.nodes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}.nodes .hub{grid-column:1/-1}

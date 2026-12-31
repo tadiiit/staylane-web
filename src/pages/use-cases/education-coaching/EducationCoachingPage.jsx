@@ -1,0 +1,5 @@
+import {Directory,List,Cards,FAQSection,enquiry} from '../../../components/common/blocks.jsx';
+
+export default function UseCasesEducationCoachingPage(){
+  return <Directory title={"Education & Coaching"} intro={"Websites and software for education & coaching businesses."} trail={[['Use Cases','/use-cases'],["Education & Coaching"]]} list={[["Tutors", "Matching subject, level and lesson time", "/use-cases/education-coaching/tutors"], ["Coaching Centres", "Organising batches and admissions", "/use-cases/education-coaching/coaching-centres"], ["Training Institutes", "Presenting syllabi and intake dates", "/use-cases/education-coaching/training-institutes"], ["Music Schools", "Scheduling lessons, recitals and terms", "/use-cases/education-coaching/music-schools"], ["Language Schools", "Placing learners by level and schedule", "/use-cases/education-coaching/language-schools"], ["Online Educators", "Explaining live and self-paced courses", "/use-cases/education-coaching/online-educators"], ["Career Coaches", "Framing a first consultation", "/use-cases/education-coaching/career-coaches"]]}></Directory>;
+}

@@ -1,0 +1,5 @@
+import {Directory,List,Cards,FAQSection,enquiry} from '../../../components/common/blocks.jsx';
+
+export default function ResourcesGuidesPage(){
+  return <Directory title="Guides" intro="Short introductions to common projects." trail={[['Resources','/resources'],["Guides"]]} list={[["Website development", "Start with what visitors need to do, then list the pages that support it", "/resources/guides/website-development"], ["Booking systems", "Separate an enquiry, a quote, a request and a confirmed reservation", "/resources/guides/booking-systems"], ["Accommodation management", "Keep property details separate from room details", "/resources/guides/accommodation-management"], ["E-commerce", "Organise categories around how shoppers search", "/resources/guides/ecommerce"], ["API integration", "List the systems, the data that moves and who owns it", "/resources/guides/api-integration"], ["Business automation", "Write the manual process down first", "/resources/guides/business-automation"]]}></Directory>;
+}

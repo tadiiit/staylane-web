@@ -1,0 +1,1 @@
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:0;margin:0 0 24px;counter-reset:s}.steps li{list-style:none;border-top:2px solid var(--a);padding-top:12px;counter-increment:s}.steps li:before{content:counter(s);color:var(--a);font-weight:600}.four{grid-template-columns:repeat(4,1fr)}

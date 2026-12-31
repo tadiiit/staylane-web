@@ -1,0 +1,5 @@
+import {Directory,List,Cards,FAQSection,enquiry} from '../../../components/common/blocks.jsx';
+
+export default function ServicesDesignPage(){
+  return <Directory title={"Design Services"} intro="Choose a service." trail={[['Services','/services'],["Design Services"]]} list={[["UI/UX Design", "User research, User journeys, Information architecture", "/services/design/ui-ux-design"], ["Website Redesign", "Website audit, Visual modernisation, Navigation", "/services/design/website-redesign"], ["Responsive Website Design", "Mobile-first layouts, Responsive navigation, Adaptable components", "/services/design/responsive-website-design"], ["Animated Website Design", "Scroll interactions, Microinteractions, Hover states", "/services/design/animated-website-design"], ["3D Configurator & Viewer", "Rotate and zoom, Colours and materials, Part options", "/services/design/3d-configurator-viewer"], ["Interactive 3D Website Design", "Scroll-driven 3D, Clickable scenes, Performance budgets", "/services/design/interactive-3d-website-design"]]}></Directory>;
+}

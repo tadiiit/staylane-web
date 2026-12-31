@@ -1,0 +1,4 @@
+.home-block{padding:24px 0;border-bottom:1px solid var(--line)}
+.home-block:nth-child(even){background:var(--card)}
+.home-block .band{background:none}
+.home-block:last-child{border:0}

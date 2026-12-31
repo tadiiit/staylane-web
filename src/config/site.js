@@ -1,0 +1,1 @@
+export const SITE={url:'https://staylane.online',email:'tatvaaditya@gmail.com',phone:'[ADD CONFIRMED MOBILE NUMBER]',register:'https://dashboard.staylane.online/register',login:'https://dashboard.staylane.online/login',explore:'https://staylane.online/explore'};
